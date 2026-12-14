@@ -6,7 +6,15 @@
     <atom:link href="https://www.drivevault.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>Honest SSD reviews, gear guides and tips for managing external drives on macOS.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 22 Oct 2026 14:40:30 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:20:40 GMT</lastBuildDate>
+    <item>
+      <title>When Will SSD Prices Drop? Chip Prices Just Fell 46%. The Shops Haven't Followed</title>
+      <link>https://www.drivevault.io/blog/when-will-ssd-prices-drop.html</link>
+      <guid isPermaLink="true">https://www.drivevault.io/blog/when-will-ssd-prices-drop.html</guid>
+      <category>Storage Market</category>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 GMT</pubDate>
+      <description>The flash chips inside SSDs have fallen 46% in seven weeks, and analysts now expect contract prices to drop from early 2027. UK shop prices have barely moved. Here is why, when that changes, and what SSDs cost today.</description>
+    </item>
     <item>
       <title>Should You Wait for Black Friday to Buy a Hard Drive or SSD in 2026?</title>
       <link>https://www.drivevault.io/blog/should-you-wait-for-black-friday-hard-drive-ssd-2026.html</link>
@@ -158,14 +166,6 @@
       <category>Product Launch</category>
       <pubDate>Mon, 22 Sep 2025 09:00:00 GMT</pubDate>
       <description>DriveVault lets you scan external hard drives once and search them forever—even when unplugged. The best offline drive catalog app for Mac. Browse, organize, and find files across all your drives instantly.</description>
-    </item>
-    <item>
-      <title>How to Find Files on External Hard Drives Without Plugging Them In (Mac)</title>
-      <link>https://www.drivevault.io/blog/find-files-without-plugging.html</link>
-      <guid isPermaLink="true">https://www.drivevault.io/blog/find-files-without-plugging.html</guid>
-      <category>How-To Guide</category>
-      <pubDate>Thu, 18 Sep 2025 09:00:00 GMT</pubDate>
-      <description>Tired of plugging in every external hard drive to find one file? Learn how to search your external drives offline on macOS using DriveVault. Scan once, search forever.</description>
     </item>
   </channel>
 </rss>
